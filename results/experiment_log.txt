@@ -1,0 +1,45 @@
+19,675 block groups, 16 features
+median baseline    random   MAE $  76,831  MAPE  50.3%  R2 -0.004  (0s)
+median baseline    spatial  MAE $  77,729  MAPE  50.7%  R2 -0.019  (0s)
+ridge regression   random   MAE $  39,128  MAPE  21.9%  R2 0.718  (0s)
+ridge regression   spatial  MAE $  40,947  MAPE  23.6%  R2 0.690  (0s)
+gradient boosting  random   MAE $  26,496  MAPE  14.6%  R2 0.851  (6s)
+gradient boosting  spatial  MAE $  45,037  MAPE  28.3%  R2 0.632  (5s)
+pytorch mlp        random   MAE $  28,380  MAPE  15.7%  R2 0.828  (196s)
+pytorch mlp        spatial  MAE $  51,118  MAPE  32.5%  R2 0.450  (224s)
+
+tuning gradient boosting (spatial CV)...
+  trial  1/30  mae $44,572  {'learning_rate': 0.1, 'max_leaf_nodes': 63, 'min_samples_leaf': 20, 'l2_regularization': 0.1, 'max_iter': 300}
+  trial  2/30  mae $43,444  {'learning_rate': 0.02, 'max_leaf_nodes': 15, 'min_samples_leaf': 5, 'l2_regularization': 0.0, 'max_iter': 1000}
+  trial  3/30  mae $44,438  {'learning_rate': 0.06, 'max_leaf_nodes': 127, 'min_samples_leaf': 20, 'l2_regularization': 1.0, 'max_iter': 1000}
+  trial  4/30  mae $44,236  {'learning_rate': 0.06, 'max_leaf_nodes': 63, 'min_samples_leaf': 20, 'l2_regularization': 1.0, 'max_iter': 1000}
+  trial  5/30  mae $44,358  {'learning_rate': 0.04, 'max_leaf_nodes': 127, 'min_samples_leaf': 40, 'l2_regularization': 0.0, 'max_iter': 600}
+  trial  6/30  mae $46,038  {'learning_rate': 0.1, 'max_leaf_nodes': 48, 'min_samples_leaf': 5, 'l2_regularization': 5.0, 'max_iter': 1000}
+  trial  7/30  mae $45,208  {'learning_rate': 0.1, 'max_leaf_nodes': 15, 'min_samples_leaf': 5, 'l2_regularization': 5.0, 'max_iter': 300}
+  trial  8/30  mae $44,964  {'learning_rate': 0.06, 'max_leaf_nodes': 15, 'min_samples_leaf': 10, 'l2_regularization': 0.1, 'max_iter': 600}
+  trial  9/30  mae $43,864  {'learning_rate': 0.04, 'max_leaf_nodes': 15, 'min_samples_leaf': 5, 'l2_regularization': 0.0, 'max_iter': 300}
+  trial 10/30  mae $45,556  {'learning_rate': 0.06, 'max_leaf_nodes': 48, 'min_samples_leaf': 40, 'l2_regularization': 0.1, 'max_iter': 600}
+  trial 11/30  mae $44,928  {'learning_rate': 0.1, 'max_leaf_nodes': 31, 'min_samples_leaf': 20, 'l2_regularization': 5.0, 'max_iter': 1000}
+  trial 12/30  mae $45,785  {'learning_rate': 0.1, 'max_leaf_nodes': 31, 'min_samples_leaf': 40, 'l2_regularization': 5.0, 'max_iter': 600}
+  trial 13/30  mae $44,543  {'learning_rate': 0.1, 'max_leaf_nodes': 63, 'min_samples_leaf': 40, 'l2_regularization': 0.1, 'max_iter': 1000}
+  trial 14/30  mae $44,806  {'learning_rate': 0.02, 'max_leaf_nodes': 48, 'min_samples_leaf': 40, 'l2_regularization': 5.0, 'max_iter': 600}
+  trial 15/30  mae $46,199  {'learning_rate': 0.04, 'max_leaf_nodes': 31, 'min_samples_leaf': 20, 'l2_regularization': 0.1, 'max_iter': 1000}
+  trial 16/30  mae $45,529  {'learning_rate': 0.1, 'max_leaf_nodes': 15, 'min_samples_leaf': 80, 'l2_regularization': 1.0, 'max_iter': 600}
+  trial 17/30  mae $45,754  {'learning_rate': 0.06, 'max_leaf_nodes': 48, 'min_samples_leaf': 10, 'l2_regularization': 0.1, 'max_iter': 1000}
+  trial 18/30  mae $44,521  {'learning_rate': 0.06, 'max_leaf_nodes': 48, 'min_samples_leaf': 10, 'l2_regularization': 5.0, 'max_iter': 600}
+  trial 19/30  mae $43,487  {'learning_rate': 0.04, 'max_leaf_nodes': 127, 'min_samples_leaf': 10, 'l2_regularization': 0.0, 'max_iter': 1000}
+  trial 20/30  mae $43,708  {'learning_rate': 0.06, 'max_leaf_nodes': 15, 'min_samples_leaf': 5, 'l2_regularization': 0.1, 'max_iter': 1000}
+  trial 21/30  mae $44,387  {'learning_rate': 0.04, 'max_leaf_nodes': 63, 'min_samples_leaf': 10, 'l2_regularization': 0.0, 'max_iter': 1000}
+  trial 22/30  mae $45,356  {'learning_rate': 0.1, 'max_leaf_nodes': 15, 'min_samples_leaf': 5, 'l2_regularization': 1.0, 'max_iter': 600}
+  trial 23/30  mae $44,004  {'learning_rate': 0.06, 'max_leaf_nodes': 15, 'min_samples_leaf': 80, 'l2_regularization': 0.1, 'max_iter': 1000}
+  trial 24/30  mae $44,928  {'learning_rate': 0.1, 'max_leaf_nodes': 63, 'min_samples_leaf': 10, 'l2_regularization': 5.0, 'max_iter': 300}
+  trial 25/30  mae $44,799  {'learning_rate': 0.06, 'max_leaf_nodes': 48, 'min_samples_leaf': 80, 'l2_regularization': 0.0, 'max_iter': 1000}
+  trial 26/30  mae $43,672  {'learning_rate': 0.02, 'max_leaf_nodes': 63, 'min_samples_leaf': 20, 'l2_regularization': 5.0, 'max_iter': 300}
+  trial 27/30  mae $45,161  {'learning_rate': 0.1, 'max_leaf_nodes': 63, 'min_samples_leaf': 80, 'l2_regularization': 0.0, 'max_iter': 1000}
+  trial 28/30  mae $45,606  {'learning_rate': 0.1, 'max_leaf_nodes': 15, 'min_samples_leaf': 10, 'l2_regularization': 1.0, 'max_iter': 300}
+  trial 29/30  mae $45,369  {'learning_rate': 0.06, 'max_leaf_nodes': 63, 'min_samples_leaf': 40, 'l2_regularization': 5.0, 'max_iter': 600}
+  trial 30/30  mae $44,543  {'learning_rate': 0.04, 'max_leaf_nodes': 48, 'min_samples_leaf': 80, 'l2_regularization': 0.0, 'max_iter': 600}
+tuned gbm          random   MAE $  28,515  MAPE  15.7%
+tuned gbm          spatial  MAE $  43,459  MAPE  26.5%
+
+saved final model + results
