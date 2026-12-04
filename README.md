@@ -1,6 +1,6 @@
-# ca-housing-ml
+# housing-price-prediction
 
-![tests](https://github.com/Slock27/ca-housing-ml/actions/workflows/tests.yml/badge.svg)
+![tests](https://github.com/Slock27/housing-price-prediction/actions/workflows/tests.yml/badge.svg)
 
 Predicting California home values with ML, plus a FastAPI service to serve the model. I did AI work on a real estate investment team last summer, and one thing that kept bugging me was how we tested models. So the main question here is:
 
